@@ -40,10 +40,5 @@
 > 👉 [Start the Quick Start Guide ↗](manual/quick-start.md)
 
 ---
-
-### Coming soon
-
-- AI Kit for Recommendations
-
 ## Must Read - [Disclaimer](https://github.com/adobe/adobe-commerce-partnerships-ai-kit/blob/main/DISCLAIMER.md)
 
